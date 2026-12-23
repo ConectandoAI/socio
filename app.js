@@ -115,7 +115,7 @@ if(cel){filme.width=600;filme.height=924;filme.poster='v/programa-cel.webp'}film
 $('cenas').innerHTML=CENAS.map(([s,t])=>`<li><button type="button" data-s="${s}"><b>0:${String(s).padStart(2,'0')}</b><span>${t}</span></button></li>`).join('')
 const marcar=()=>{const n=CENAS.findLastIndex(c=>filme.currentTime>=c[0]-.2);document.querySelectorAll('#cenas button').forEach((b,i)=>i===n?b.setAttribute('aria-current','true'):b.removeAttribute('aria-current'))}
 filme.ontimeupdate=marcar
-$('cenas').onclick=e=>{const b=e.target.closest('button');if(!b)return;const ir=()=>{filme.currentTime=+b.dataset.s+.05;toca(filme)};mexeu=true;if(filme.readyState)ir();else{filme.addEventListener('loadedmetadata',ir,{once:true});filme.preload='auto';filme.load()}}
+$('cenas').onclick=e=>{const b=e.target.closest('button');if(!b)return;const ir=()=>{filme.currentTime=+b.dataset.s+.05;toca(filme)};mexeu=true;const r=filme.getBoundingClientRect();if(r.top<0||r.bottom>innerHeight)filme.scrollIntoView({block:'center'});if(filme.readyState)ir();else{filme.addEventListener('loadedmetadata',ir,{once:true});filme.preload='auto';filme.load()}}
 let mexeu=calmo,peloSite=false;filme.onpause=()=>{if(!peloSite&&!filme.ended&&!filme.seeking)mexeu=true;peloSite=false}
 new IntersectionObserver(([e])=>{if(e.isIntersecting){if(!mexeu&&!filme.ended)toca(filme)}else if(!filme.paused){peloSite=true;filme.pause()}},{threshold:.55}).observe(filme)
 

@@ -69,3 +69,5 @@ footer{background:var(--fundo-noite);color:var(--luz);padding:30px 0}footer .mio
 
 /* compra */
 .etiqueta p.miudo{font-size:1rem;margin:16px 0 0}.final .acoes{justify-content:center;display:flex;flex-wrap:wrap;gap:14px 30px;align-items:center}
+.etiqueta p.precisa{border-left:6px solid var(--anil);padding-left:18px;font-size:1.12rem}
+@media(prefers-reduced-motion:reduce){.palco canvas{display:none}}
