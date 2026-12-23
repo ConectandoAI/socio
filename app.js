@@ -87,13 +87,17 @@ const ESTILOS=[['cru','Sem edição','Como saiu do celular'],['torre','Torre','A
 const pilha=$('pilhaVideo'),tocar=$('tocar');let estilo='torre',vivo=null,comSom=false,vendo=false
 $('estilos').innerHTML=ESTILOS.map(([i,n,d])=>`<button type="button" data-e="${i}" aria-pressed="${i===estilo}"><b>${n}</b><span>${d}</span></button>`).join('')
 const rotulo=()=>tocar.textContent=vivo&&!vivo.paused&&comSom?'Pausar':'Tocar com som'
+// vivo = o que está na tela. Se a pessoa tocar em outro antes de o vídeo chegar, só o último pedido entra.
+let chegando=null
 function porEstilo(id,anima){
  estilo=id;for(const b of $('estilos').children)b.setAttribute('aria-pressed',b.dataset.e===id)
- const v=document.createElement('video'),t=vivo?vivo.currentTime:0,velho=vivo;v.playsInline=true;v.loop=true;v.muted=!comSom;v.poster=velho?'':`v/ed-${id}.webp`;v.preload=vendo?'auto':'none';v.src=`v/ed-${id}.mp4`;v.setAttribute('aria-label','Vídeo da Neide, estilo '+ESTILOS.find(e=>e[0]===id)[1]);vivo=v;v.onplay=v.onpause=rotulo
- const entrar=()=>{if(vivo!==v)return;if(anima&&!calmo)v.classList.add('novo');pilha.append(v);if(vendo&&(!calmo||comSom))toca(v);if(velho){velho.muted=true;setTimeout(()=>{velho.pause();velho.remove()},anima&&!calmo?720:0)}}
- if(!velho)entrar();else{v.preload='auto';v.onloadedmetadata=()=>{v.currentTime=Math.min(t,v.duration-.1)};v.onseeked=()=>{v.onseeked=null;entrar()};v.load()}
+ if(chegando){chegando.onseeked=chegando.onloadeddata=null;chegando.removeAttribute('src');chegando.load();chegando=null}
+ const v=document.createElement('video'),velho=vivo;v.playsInline=true;v.loop=true;v.muted=true;v.poster=velho?'':`v/ed-${id}.webp`;v.preload=vendo||velho?'auto':'none';v.src=`v/ed-${id}.mp4`;v.setAttribute('aria-label','Vídeo da Neide, estilo '+ESTILOS.find(e=>e[0]===id)[1]);v.onplay=v.onpause=rotulo
+ const entrar=()=>{chegando=null;vivo=v;v.muted=!comSom;$('aparelho').removeAttribute('aria-busy');if(anima&&!calmo)v.classList.add('novo');pilha.append(v);if(vendo&&(!calmo||comSom))toca(v);if(velho){velho.muted=true;setTimeout(()=>{velho.pause();velho.remove()},anima&&!calmo?720:0)}rotulo()}
+ if(!velho)return entrar()
+ chegando=v;$('aparelho').setAttribute('aria-busy','true');v.onloadeddata=()=>{v.onloadeddata=null;v.onseeked=()=>{v.onseeked=null;entrar()};v.currentTime=Math.min(velho.currentTime+.15,v.duration-.1)};v.load()
 }
-porEstilo(estilo,false);$('estilos').onclick=e=>{const b=e.target.closest('button');if(b&&b.dataset.e!==estilo){vendo=true;porEstilo(b.dataset.e,true)}}
+porEstilo(estilo,false);$('estilos').onclick=e=>{const b=e.target.closest('button');if(b&&b.dataset.e!==estilo){vendo=true;b.scrollIntoView({block:'nearest',inline:'center',behavior:calmo?'auto':'smooth'});porEstilo(b.dataset.e,true)}}
 tocar.onclick=()=>{if(!vivo.paused&&comSom){vivo.pause();comSom=false}else{if(!comSom)vivo.currentTime=0;comSom=true;vivo.muted=false;toca(vivo)}rotulo()}
 new IntersectionObserver(([e])=>{vendo=e.isIntersecting;if(vendo){if(!calmo)toca(vivo)}else vivo.pause()},{threshold:.3}).observe(pilha)
 
