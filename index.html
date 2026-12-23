@@ -5,147 +5,110 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>SÓC.IO | Uma equipe digital para quem trabalha sozinho</title>
 <meta name="description" content="Você conta a ideia em uma frase. O SÓC.IO prepara a mensagem, o post, a página e o vídeo, e espera a sua aprovação.">
-<!--endereco--><link rel="canonical" href="https://conectandoai.github.io/socio/"><meta property="og:url" content="https://conectandoai.github.io/socio/"><meta property="og:image" content="https://conectandoai.github.io/socio/capa.jpg"><!--/endereco-->
+<!--endereco--><link rel="canonical" href="https://socio.maiconlourenco.com/"><meta property="og:url" content="https://socio.maiconlourenco.com/"><meta property="og:image" content="https://socio.maiconlourenco.com/capa.jpg"><!--/endereco-->
 <meta property="og:type" content="website"><meta property="og:locale" content="pt_BR">
 <meta property="og:title" content="Você entra com a ideia. Eu entro com a equipe.">
-<meta property="og:description" content="Escolha o seu negócio e veja o SÓC.IO trabalhar.">
+<meta property="og:description" content="Mensagem, post, página e vídeo prontos para você ler e aprovar.">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
-<meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#1239E6">
+<meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#0F1550">
 <link rel="icon" href="pontinho.svg" type="image/svg+xml">
-<link rel="preload" href="archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="gabarito.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="a/d000.webp" media="(orientation:landscape)"><link rel="preload" as="image" href="a/p000.webp" media="(orientation:portrait)">
 <link rel="stylesheet" href="estilo.css">
+<noscript><style>.passo{opacity:1!important;position:static!important;transform:none!important}.abertura{height:auto!important}</style></noscript>
 </head>
-<body>
-<a class="pular" href="#mesa">Pular para as peças prontas</a>
-<header class="topo">
- <div class="barra">
-  <a class="logo" href="#" aria-label="SÓC.IO, início"><svg viewBox="0 0 92 68" aria-hidden="true"><path d="M62 17c18-3 27 0 27 5 0 8-20 20-44 26S3 53 3 46c0-4 6-9 16-14" fill="none" stroke="#FFCE39" stroke-width="5" stroke-linecap="round"/><circle cx="45" cy="34" r="28" fill="#07080C"/><path d="M18 45c4 5 15 6 27 3s23-8 30-13" fill="none" stroke="#FFCE39" stroke-width="5"/><ellipse cx="35" cy="26" rx="5.5" ry="8" fill="#fff"/><ellipse cx="50" cy="26" rx="5.5" ry="8" fill="#fff"/><circle cx="33.5" cy="27.5" r="3" fill="#07080C"/><circle cx="48.5" cy="27.5" r="3" fill="#07080C"/></svg>SÓC.IO</a>
-  <nav aria-label="Nesta página"><a href="#dentro">O que vem dentro</a><a href="#custo">Quanto custa</a><a href="#duvidas">Dúvidas</a><a class="fica" href="#acesso">Pedir acesso</a></nav>
- </div>
- <div class="abre">
-  <div class="fala">
-   <h1><span>Você entra com a ideia.</span> <span>Eu entro com a equipe.</span></h1>
-   <p class="sub">Para quem trabalha sozinho. Conte o que você faz em uma frase, e o Sócio volta com mensagem, post, página, vídeo e um plano para a semana. Nada sai sem a sua aprovação.</p>
-   <form class="escolha" onsubmit="return false">
-    <label for="negocio">Veja com um negócio parecido com o seu</label>
-    <div class="caixa"><select id="negocio"></select></div>
-   </form>
-   <div class="acoes"><a class="botao sol" href="#acesso">Pedir acesso</a><a class="botao vazado" href="#programa">Ver o programa rodando</a></div>
-  </div>
-  <div class="orbita" id="orbita">
-   <div class="giro" id="giro" role="group" aria-label="Peças que o Sócio preparou. Toque em uma para abrir.">
-    <svg class="anel tras" viewBox="-500 -500 1000 1000" aria-hidden="true"><path/></svg>
-    <button class="ponto" id="ponto" type="button" aria-label="Fazer o Sócio trabalhar de novo">
-     <svg viewBox="-60 -60 120 120" aria-hidden="true"><circle r="58" fill="#07080C"/><g class="olhos"><ellipse cx="-20" cy="-14" rx="12" ry="18" fill="#fff"/><ellipse cx="16" cy="-14" rx="12" ry="18" fill="#fff"/><g id="pupilas"><circle cx="-20" cy="-12" r="6.5" fill="#07080C"/><circle cx="16" cy="-12" r="6.5" fill="#07080C"/></g></g></svg>
-    </button>
-    <svg class="anel frente" viewBox="-500 -500 1000 1000" aria-hidden="true"><path/></svg>
-   </div>
-   <div class="placa"><p id="andamento" aria-live="polite"></p><button type="button" id="parar" aria-pressed="false">Parar o giro</button></div>
-  </div>
- </div>
+<body data-luz="noite">
+<a class="pular" href="#mesa">Pular a abertura</a>
+<header class="barra">
+ <a class="logo" href="#" aria-label="SÓC.IO, início"><svg viewBox="0 0 92 68" aria-hidden="true"><path d="M62 17c18-3 27 0 27 5 0 8-20 20-44 26S3 53 3 46c0-4 6-9 16-14" fill="none" stroke="#FFC52E" stroke-width="5" stroke-linecap="round"/><circle cx="45" cy="34" r="28" fill="#07080C"/><path d="M18 45c4 5 15 6 27 3s23-8 30-13" fill="none" stroke="#FFC52E" stroke-width="5"/><ellipse cx="35" cy="26" rx="5.5" ry="8" fill="#fff"/><ellipse cx="50" cy="26" rx="5.5" ry="8" fill="#fff"/><circle cx="33.5" cy="27.5" r="3" fill="#07080C"/><circle cx="48.5" cy="27.5" r="3" fill="#07080C"/></svg>SÓC.IO</a>
+ <nav aria-label="Nesta página"><a href="#equipe">A equipe</a><a href="#edicoes">Vídeos</a><a href="#preco">Preço</a><a class="botao pequeno" href="#acesso">Quero o meu</a></nav>
 </header>
 <main>
-<section class="faixa curta" id="curta"><div class="miolo">
-<div><h2>Era pra ser só você mesmo?</h2>
-<p>Quem trabalha sozinho atende, vende, posta, cobra e ainda responde mensagem de madrugada. O Sócio pega a parte que fica para depois e devolve pronta para você ler.</p>
-<p>Você continua dizendo a palavra final: “Pode.”</p>
-<p class="miudo">Filme de 15 segundos feito com inteligência artificial. A Bia não existe, e a equipe dentro do computador não é deste tamanho.</p></div>
-<video controls playsinline preload="none" poster="v/filme.webp" src="v/filme.mp4" width="720" height="1280" aria-label="Filme: uma pessoa cansada abre o computador, e uma equipe em miniatura sai de dentro e arruma a mesa dela"></video>
-</div></section>
-<section class="faixa mesa" id="mesa"><div class="miolo">
- <div class="cabeca"><h2>Isto volta para você aprovar</h2><p id="mesaFrase"></p></div>
- <div class="bancada">
-  <div class="abas" role="tablist" aria-label="Peças" id="abas" aria-orientation="vertical"></div>
-  <div class="visor" id="visor" role="tabpanel" tabindex="0"></div>
+<section class="abertura" id="abertura" aria-label="Abertura">
+ <div class="palco">
+  <picture><source media="(orientation:portrait)" srcset="a/p000.webp"><img id="capa" src="a/d000.webp" alt="Mesa à noite, com o notebook se abrindo e uma luz saindo de dentro" width="1600" height="900" fetchpriority="high"></picture>
+  <canvas id="filme3d" aria-hidden="true"></canvas><div class="sombra" aria-hidden="true"></div>
+  <div class="passos">
+   <div class="passo" data-de="-1" data-ate="1.1"><h1>Você entra com a ideia. Eu entro com a equipe.</h1><p>Mensagem, post, página e vídeo prontos para você ler. Nada sai sem o seu “pode”.</p><div class="acoes"><a class="botao" href="#acesso">Quero o meu</a><a class="fio" href="#mesa">Ver com um negócio como o meu</a></div></div>
+   <div class="passo" data-de="1.7" data-ate="3.3"><h2>Você conta uma vez o que vende.</h2></div>
+   <div class="passo" data-de="3.9" data-ate="5.7"><h2>Eles pesquisam, escrevem e desenham.</h2></div>
+   <div class="passo" data-de="6.2" data-ate="7.6"><h2>Montam a página e gravam o vídeo.</h2></div>
+   <div class="passo fim" data-de="8.7" data-ate="99"><h2>Você lê e diz: pode.</h2></div>
+  </div>
+  <div class="desce" id="desce" aria-hidden="true"><i></i>Role para acordar a equipe</div>
  </div>
- <p class="nota"><b>O que é real nesta demonstração.</b> O negócio é inventado. A mensagem e o plano da semana saíram do programa a partir da frase, sem usar inteligência artificial. O carrossel, a página e o vídeo foram desenhados por ele com textos de exemplo. No seu caso, quem escreve é o seu Claude, com o que você contar.</p>
- <noscript><p class="nota">Esta demonstração precisa de JavaScript. Os outros trechos da página funcionam sem ele.</p></noscript>
-</div></section>
-
-<section class="faixa programa" id="programa"><div class="miolo">
- <div class="cabeca"><h2>O programa rodando, sem corte</h2><p>Esta é a tela de verdade, com uma professora inventada. A gravação não foi acelerada.</p></div>
- <div class="cinema">
-  <div class="tela"><video id="filme" controls muted playsinline preload="none" poster="v/programa.webp" width="1120" height="762" aria-label="Gravação da tela do SÓC.IO: a frase é escrita, a mensagem aparece, uma peça é aprovada e o preço muda. Sem som."></video></div>
-  <ol class="cenas" id="cenas"></ol>
- </div>
- <p class="nota clara">A pesquisa na internet e a equipe com IA ficaram desligadas nesta gravação, e o aviso que o navegador mostra antes de trocar o preço não aparece nela. Com a equipe ligada demora mais: no nosso ensaio de 22/12/2026, quatro peças para uma loja de bolo inventada levaram 131 segundos. O tempo muda conforme o pedido.<span class="so-cel"> Aqui no celular a gravação mostra uma janela estreita, para dar para ler, mas o programa roda no computador.</span></p>
-</div></section>
-
-<section class="faixa dentro" id="dentro"><div class="miolo">
- <div class="cabeca"><h2>O que vem dentro</h2><p>Você começa com uma frase, um vídeo seu ou um link. O Sócio decide quem da equipe entra.</p></div>
- <dl class="times">
-  <div><dt>Pesquisa</dt><dd>Abre o navegador, procura quem vende parecido, lê o que cada um promete e guarda o link. Avisa quando não conseguiu conferir.</dd></div>
-  <div><dt>Texto</dt><dd>Oferta, mensagem, post e roteiro. O que só você sabe fica marcado para completar.</dd></div>
-  <div><dt>Imagem</dt><dd>Post, carrossel e story em seis visuais, com a sua cor, o seu nome e a sua foto.</dd></div>
-  <div><dt>Página</dt><dd>Seis visuais para a mesma página. Sai em um arquivo pronto, e o Sócio confere se o que foi ao ar é o que você aprovou.</dd></div>
-  <div><dt>Vídeo</dt><dd>23 estilos para quem não quer aparecer. Documentário com fatos conferidos e imagens de época. Cenas impossíveis prontas para colar na sua IA de vídeo. Se você gravou, ele tira as pausas, põe legenda e separa os melhores trechos.</dd></div>
-  <div><dt>Memória</dt><dd>Guarda preço, tom, marca e o que você já decidiu. Você pode ver, corrigir e apagar.</dd></div>
- </dl>
-</div>
- <div class="fita" id="fita" role="region" tabindex="0" aria-label="Exemplos de estilos de vídeo. Role para o lado."></div>
 </section>
 
-<section class="faixa preco"><div class="miolo">
- <div class="cabeca"><h2>Mudou o preço? Tudo muda junto.</h2><p>As três peças são refeitas e a aprovação antiga cai. Assim não sobra preço velho em um canal. Arraste para testar.</p></div>
- <div class="regua"><label for="valor">Preço da aula</label><input id="valor" type="range" min="60" max="150" step="5" value="80"><output id="valorTexto" for="valor">R$ 80,00</output></div>
- <div class="trio" id="trio"></div>
- <div class="acoes"><button class="botao" type="button" id="aprovarTrio">Aprovar as três</button><p id="trioDiz" aria-live="polite"></p></div>
-</div></section>
-
-<section class="faixa custo" id="custo"><div class="miolo">
- <div class="cabeca"><h2>O que você paga fora do SÓC.IO</h2><p>O Sócio usa a sua assinatura do Claude. Ela é contratada por você, direto com a Anthropic, e tem limite de uso a cada cinco horas e por semana.</p></div>
- <table>
-  <thead><tr><th scope="col">Item</th><th scope="col">Quanto</th><th scope="col">Precisa?</th></tr></thead>
-  <tbody>
-   <tr><th scope="row">Claude Pro, com o Claude Code</th><td><b>US$ 20 por mês</b>, ou US$ 200 por um ano (US$ 17 por mês)</td><td>Sim. É o plano pago mais barato que serve.</td></tr>
-   <tr><th scope="row">Claude Max</th><td>US$ 100 por mês</td><td>Só se o limite do Pro ficar pequeno para você.</td></tr>
-   <tr><th scope="row">Programas para fazer vídeo</th><td>R$ 0</td><td>Só para vídeo. O Claude instala, e ocupam cerca de 2 GB.</td></tr>
-   <tr><th scope="row">Hospedagem da página</th><td>Há opções gratuitas</td><td>Só se você for publicar. Endereço próprio é pago à parte.</td></tr>
-   <tr><th scope="row">Anúncios</th><td>O que você decidir</td><td>Não. Se anunciar, você paga direto à plataforma.</td></tr>
-  </tbody>
- </table>
- <p class="nota">Preços dos Estados Unidos, sem imposto, vistos em 23/12/2026 em <a href="https://claude.com/pricing" target="_blank" rel="noopener">claude.com/pricing</a>. A Anthropic informa que o valor <a href="https://support.claude.com/en/articles/8325606-what-is-the-pro-plan" target="_blank" rel="noopener">muda conforme o país</a>. Veja o seu antes de assinar, em <a href="https://claude.ai/upgrade" target="_blank" rel="noopener">claude.ai/upgrade</a>.</p>
- <div class="aviso"><p><b>E o SÓC.IO?</b> O preço ainda não foi definido. Quem pede acesso fica sabendo o valor antes de pagar qualquer coisa.</p><a class="botao" href="#acesso">Pedir acesso</a></div>
-</div></section>
-
-<section class="faixa nao"><div class="miolo">
- <h2>O que ele não faz</h2>
- <ul>
-  <li><b>Não publica nem envia.</b> Ele prepara. Quem aperta o botão é você.</li>
-  <li><b>Não promete venda.</b> Ajuda a testar mais rápido, e a resposta vem do seu cliente.</li>
-  <li><b>Não mexe no dinheiro dos seus anúncios.</b> Escreve a campanha e lê os números que você informar.</li>
-  <li><b>Não lê sozinho os anúncios do Instagram e do TikTok.</b> Mostra os do Google e entrega o link da busca nos outros.</li>
-  <li><b>Não roda no celular.</b> Precisa de um computador com Windows.</li>
-  <li><b>Não funciona só com o ChatGPT.</b> Hoje, o que está testado é o Claude.</li>
-  <li><b>Não acerta sempre.</b> Confira nomes, datas e preços antes de aprovar.</li>
- </ul>
-</div></section>
-
-<section class="faixa volta" id="devolucao"><div class="miolo">
- <p class="sete" aria-hidden="true">7</p>
- <div><h2>Sete dias para desistir</h2>
- <p>Comprou pela internet e se arrependeu? A lei dá 7 dias, contados da contratação ou do recebimento, para cancelar e receber de volta o que pagou. Não precisa explicar o motivo.</p>
- <p>É o <a href="https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm#art49" target="_blank" rel="noopener">artigo 49 do Código de Defesa do Consumidor</a>. Ele vale para a compra do SÓC.IO. A assinatura do Claude é um contrato separado, com a Anthropic.</p></div>
-</div></section>
-
-<section class="faixa duvidas" id="duvidas"><div class="miolo">
- <h2>Dúvidas</h2>
- <div class="lista">
-  <details><summary>Preciso saber programar?</summary><p>Não. Você instala o Claude Code, abre a pasta que recebe e escreve “instala o SÓC.IO”. O Claude faz o resto e pede a sua permissão quando precisa.</p></details>
-  <details><summary>Ainda não tenho um negócio. Serve?</summary><p>Serve para começar. Se você só tem uma ideia, ele prepara uma mensagem para testar com dez pessoas antes de gastar com o resto.</p></details>
-  <details><summary>Já tenho clientes. O que muda?</summary><p>Ele começa por quem já conhece você: uma mensagem de retorno, um post com a dúvida que sempre fazem e um plano de sete dias.</p></details>
-  <details><summary>Preciso aparecer nos vídeos?</summary><p>Não. Você escreve o texto e escolhe o estilo. Pode usar música, a sua voz ou uma voz artificial em português.</p></details>
-  <details><summary>Onde ficam os meus arquivos?</summary><p>No seu computador. O que você pede à equipe com IA, ou à pesquisa, vai para o Claude na sua própria conta.</p></details>
-  <details><summary>E se o meu limite do Claude acabar no meio?</summary><p>O que já ficou pronto continua salvo, e a tela mostra quando o limite volta. O que não usa IA segue funcionando.</p></details>
-  <details><summary>Esses negócios são clientes de verdade?</summary><p>Não. Todos os negócios desta página são inventados. O SÓC.IO ainda não tem depoimentos para mostrar.</p></details>
+<section class="mesa" id="mesa" data-luz="aurora"><div class="miolo">
+ <form class="frase" onsubmit="return false"><label for="negocio">Eu digo ao Sócio:</label><span class="troca"><select id="negocio"></select></span></form>
+ <p class="volta" id="mesaFrase"></p>
+ <div class="bancada">
+  <div class="abas" role="tablist" aria-label="Peças" id="abas"></div>
+  <div class="visor" id="visor" role="tabpanel" tabindex="0"></div>
  </div>
+ <p class="nota">O negócio é inventado. A mensagem e o plano saíram do programa a partir da frase, sem IA. O carrossel, a página e o vídeo foram desenhados por ele com textos de exemplo. No seu caso, quem escreve é o seu Claude, com o que você contar.</p>
 </div></section>
 
-<section class="faixa fim" id="acesso"><div class="miolo">
- <h2>O que está parado por aí?</h2>
- <div><p>Me chame no Instagram e conte em uma frase o que você faz ou quer fazer. Eu respondo com o próximo passo.</p>
- <a class="botao" href="https://www.instagram.com/maiconlourencoia/" target="_blank" rel="noopener">Pedir acesso no Instagram</a></div>
+<section class="equipe" id="equipe" data-luz="noite"><div class="trilho"><div class="fila" id="fila">
+ <div class="abre-equipe"><h2>Conheça quem trabalha para você</h2><p>Você começa com uma frase, um vídeo seu ou um link. O Sócio decide quem entra.</p></div>
+ <article style="--c:#17A589"><img src="e/pesquisa.webp" alt="" width="900" height="1080" loading="lazy"><div><h3>Pesquisa</h3><p>Abre o navegador, procura quem vende parecido, lê o que cada um promete e guarda o link. Avisa quando não conseguiu conferir.</p></div></article>
+ <article style="--c:#FFC52E"><img src="e/texto.webp" alt="" width="900" height="1080" loading="lazy"><div><h3>Texto</h3><p>Oferta, mensagem, post e roteiro. O que só você sabe fica marcado para completar.</p></div></article>
+ <article style="--c:#F58FB4"><img src="e/imagem.webp" alt="" width="900" height="1080" loading="lazy"><div><h3>Imagem</h3><p>Post, carrossel e story em seis visuais, com a sua cor, o seu nome e a sua foto.</p></div></article>
+ <article style="--c:#FF6A48"><img src="e/pagina.webp" alt="" width="900" height="1080" loading="lazy"><div><h3>Página</h3><p>Seis visuais para a mesma página, em um arquivo pronto. Depois confere se o que foi ao ar é o que você aprovou.</p></div></article>
+ <article style="--c:#6F8BFF"><img src="e/video.webp" alt="" width="900" height="1080" loading="lazy"><div><h3>Vídeo</h3><p>Tira as pausas do que você gravou e edita em cinco estilos. Não quer aparecer? Tem 23 visuais e documentário com fatos conferidos.</p></div></article>
+ <article style="--c:#B49AFF"><img src="e/memoria.webp" alt="" width="900" height="1080" loading="lazy"><div><h3>Memória</h3><p>Guarda preço, tom, marca e o que você já decidiu. Você pode ver, corrigir e apagar.</p></div></article>
+</div></div></section>
+
+<section class="edicoes" id="edicoes" data-luz="coral"><div class="miolo">
+ <div class="lado"><h2>O mesmo vídeo cru. Cinco edições.</h2><p>Você grava no celular e manda. Escolha um estilo e veja a mesma gravação mudar na hora, sem perder o ponto da fala.</p>
+  <div class="estilos" id="estilos" role="group" aria-label="Estilo de edição"></div>
+  <p class="nota">A Neide é uma personagem criada com inteligência artificial. A edição foi feita pelo motor do SÓC.IO.</p></div>
+ <div class="aparelho" id="aparelho"><div class="pilha-video" id="pilhaVideo"></div><div class="controles"><button type="button" id="tocar">Tocar com som</button></div></div>
 </div></section>
+
+<section class="filmes" id="filmes" data-luz="noite"><div class="miolo">
+ <div class="cabeca"><h2>Filmes inteiros, com começo, meio e fim</h2></div>
+ <div class="sala" id="sala"></div>
+ <p class="nota">Pessoas e negócios criados com inteligência artificial. A casa e a equipe em miniatura foram feitas em 3D. <a href="https://estilo.maiconlourenco.com/" target="_blank" rel="noopener">Ver os 23 visuais sem gravação</a></p>
+</div></section>
+
+<section class="programa" id="programa" data-luz="ceu"><div class="miolo">
+ <div class="cabeca"><h2>O programa de verdade, sem corte</h2><p>Uma professora inventada escreve a frase, aprova uma peça e muda o preço. A aprovação antiga cai sozinha.</p></div>
+ <div class="notebook" id="notebook"><video id="filme" controls muted playsinline preload="none" poster="v/programa.webp" width="1120" height="762" aria-label="Gravação da tela do SÓC.IO: a frase é escrita, a mensagem aparece, uma peça é aprovada e o preço muda. Sem som."></video></div>
+ <ol class="cenas" id="cenas"></ol>
+ <p class="nota">A gravação não foi acelerada. A pesquisa e a equipe com IA ficaram desligadas nela. Com a equipe ligada demora mais: no nosso ensaio de 22/12/2026, quatro peças levaram 131 segundos.<span class="so-cel"> O programa roda no computador.</span></p>
+</div></section>
+
+<section class="preco" id="preco" data-luz="sol"><div class="miolo">
+ <div class="etiqueta"><h2>O Sócio inteiro por</h2><p class="valor" aria-label="297 reais"><span aria-hidden="true">R$</span><b id="valor" aria-hidden="true">297</b></p>
+  <p>Os seis profissionais, os cinco estilos de edição, os 23 visuais e o documentário. Você tem 7 dias para desistir e receber de volta.</p><a class="botao escuro" href="#acesso">Quero o meu</a></div>
+ <div class="fora"><h3>O que você paga fora do SÓC.IO</h3>
+  <dl><div><dt>Claude Pro</dt><dd><b>US$ 20 por mês.</b> É o plano mais barato que serve. Você assina direto com a Anthropic, e ele tem limite de uso.</dd></div>
+  <div><dt>Programas de vídeo</dt><dd><b>R$ 0.</b> O Claude instala. Ocupam cerca de 2 GB.</dd></div>
+  <div><dt>Hospedagem</dt><dd><b>Há opções gratuitas.</b> Só se você for publicar a página. Endereço próprio é à parte.</dd></div>
+  <div><dt>Anúncios</dt><dd><b>O que você decidir.</b> Direto com a plataforma, se quiser anunciar.</dd></div></dl>
+  <p class="nota">Preço dos Estados Unidos, sem imposto, visto em 23/12/2026 em <a href="https://claude.com/pricing" target="_blank" rel="noopener">claude.com/pricing</a>. Muda conforme o país.</p></div>
+</div></section>
+
+<section class="franco" id="duvidas" data-luz="aurora"><div class="miolo">
+ <div><h2>Antes que você pergunte</h2>
+ <div class="lista">
+  <details open><summary>O que ele não faz?</summary><p>Não publica, não envia mensagem e não mexe no dinheiro dos seus anúncios: quem aperta o botão é você. Não promete venda. Não lê sozinho os anúncios do Instagram e do TikTok: entrega o link da busca. E pode errar, então confira nomes, datas e preços.</p></details>
+  <details><summary>Em que computador roda?</summary><p>Em computador com Windows. Não roda no celular e não funciona só com o ChatGPT. Hoje, o que está testado é o Claude.</p></details>
+  <details><summary>Preciso saber programar?</summary><p>Não. Você instala o Claude Code, abre a pasta que recebe e escreve “instala o SÓC.IO”. O Claude faz o resto e pede a sua permissão quando precisa.</p></details>
+  <details><summary>Ainda não tenho um negócio. Serve?</summary><p>Serve para começar. Ele prepara uma mensagem para testar a ideia com dez pessoas antes de você gastar com o resto.</p></details>
+  <details><summary>Preciso aparecer nos vídeos?</summary><p>Não. Você escreve o texto e escolhe o visual. Pode usar música, a sua voz ou uma voz artificial em português.</p></details>
+  <details><summary>Onde ficam os meus arquivos?</summary><p>No seu computador. O que você pede à equipe com IA, ou à pesquisa, vai para o Claude na sua própria conta.</p></details>
+  <details><summary>E se eu me arrepender?</summary><p>Você tem 7 dias para cancelar e receber de volta, sem explicar o motivo. É o <a href="https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm#art49" target="_blank" rel="noopener">artigo 49 do Código de Defesa do Consumidor</a>. A assinatura do Claude é um contrato separado, com a Anthropic.</p></details>
+  <details><summary>Já tem cliente usando?</summary><p>Ainda não há depoimentos para mostrar. Todos os negócios desta página são inventados.</p></details>
+ </div></div>
+ <img class="curioso" src="e/memoria.webp" alt="" width="900" height="1080" loading="lazy">
+</div></section>
+
+<section class="final" id="acesso" data-luz="noite">
+ <picture><source media="(orientation:portrait)" srcset="a/p109.webp"><img src="a/d109.webp" alt="A mesa de manhã, com tudo pronto e a equipe em volta" width="1600" height="900" loading="lazy"></picture>
+ <div class="miolo"><h2>O que está parado por aí?</h2><p>Me chame no Instagram e conte em uma frase o que você faz ou quer fazer. Eu respondo com o próximo passo.</p><a class="botao" href="https://www.instagram.com/maiconlourencoia/" target="_blank" rel="noopener">Chamar no Instagram</a></div>
+</section>
 </main>
 <footer><div class="miolo"><span>SÓC.IO, por Maicon Lourenço</span><span>Produto independente, sem vínculo com a Anthropic.</span><a href="https://www.instagram.com/maiconlourencoia/" target="_blank" rel="noopener">@maiconlourencoia</a></div></footer>
 <script src="dados.js"></script><script src="app.js"></script>
