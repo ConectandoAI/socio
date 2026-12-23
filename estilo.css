@@ -66,3 +66,6 @@ footer{background:var(--fundo-noite);color:var(--luz);padding:30px 0}footer .mio
 @media(max-width:480px){.troca select{min-height:48px;padding-right:1.6em}}
 .pilha-video::after{content:"";position:absolute;z-index:3;left:50%;top:50%;width:54px;height:54px;margin:-27px;border-radius:50%;border:5px solid rgba(255,243,228,.35);border-top-color:#FFF3E4;opacity:0;pointer-events:none;transition:opacity .2s}
 .aparelho[aria-busy]  .pilha-video::after{opacity:1;transition-delay:.25s;animation:roda .8s linear infinite}@keyframes roda{to{transform:rotate(1turn)}}
+
+/* compra */
+.etiqueta p.miudo{font-size:1rem;margin:16px 0 0}.final .acoes{justify-content:center;display:flex;flex-wrap:wrap;gap:14px 30px;align-items:center}
