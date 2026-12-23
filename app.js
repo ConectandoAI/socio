@@ -101,6 +101,26 @@ porEstilo(estilo,false);$('estilos').onclick=e=>{const b=e.target.closest('butto
 tocar.onclick=()=>{if(!vivo.paused&&comSom){vivo.pause();comSom=false}else{if(!comSom)vivo.currentTime=0;comSom=true;vivo.muted=false;toca(vivo)}rotulo()}
 new IntersectionObserver(([e])=>{vendo=e.isIntersecting;if(vendo){if(!calmo)toca(vivo)}else vivo.pause()},{threshold:.3}).observe(pilha)
 
+/* Vídeo de apresentação: ponha o arquivo em v/ e escreva o nome aqui. */
+const APRESENTACAO=''
+if(APRESENTACAO){$('falo').src='v/'+APRESENTACAO+'.mp4';$('falo').poster='v/'+APRESENTACAO+'.webp';$('apresenta').hidden=false;new IntersectionObserver(([e])=>{if(!e.isIntersecting)$('falo').pause()}).observe($('falo'))}
+
+/* Obra em 3D: a régua é a obra. Ela anda sozinha uma vez e depois obedece à mão. */
+const monta=$('monta'),regua=$('regua'),FASES=[[0,'A planta no papel'],[145,'As paredes sobem'],[350,'O telhado'],[530,'As janelas e a pintura'],[630,'O jardim'],[765,'A noite chega']]
+const CASAS=[['a','Térrea, areia, porta verde'],['b','Dois andares, branca, com piscina'],['c','Dois andares, terracota, porta azul']]
+let naMao=false,somObra=false,alvo=0,indo=false
+$('casas').innerHTML=CASAS.map(([i,t])=>`<button type="button" data-i="${i}" aria-pressed="false"><img src="v/casa-${i}.webp" alt="" width="270" height="480" loading="lazy"><span>${t}</span></button>`).join('')
+const fase=()=>{const f=FASES.findLast(x=>+regua.value>=x[0])[1];$('fase').textContent=naMao?f:'Arraste para construir';regua.setAttribute('aria-valuetext',f);regua.style.setProperty('--p',regua.value/10+'%')}
+const casa=i=>{$('casaFoto').hidden=!i;if(i)$('casaFoto').src=`v/casa-${i}.webp`,$('casaFoto').alt=CASAS.find(c=>c[0]===i)[1];for(const b of $('casas').children)b.setAttribute('aria-pressed',b.dataset.i===i)}
+const irPara=()=>{if(indo||!monta.duration)return;indo=true;monta.currentTime=alvo}
+monta.onseeked=()=>{indo=false;if(!somObra&&Math.abs(monta.currentTime-alvo)>.05)irPara()}
+const paraMontar=()=>{if(somObra||!monta.src){somObra=false;monta.pause();monta.controls=false;monta.muted=true;indo=false;monta.src='v/obra-monta.mp4';monta.preload='auto';monta.load();monta.onloadedmetadata=irPara;$('verObra').textContent='Assistir com som'}}
+regua.oninput=()=>{naMao=true;casa();paraMontar();monta.pause();alvo=Math.min(regua.value/1000*(monta.duration||14),(monta.duration||14)-.04);irPara();fase()}
+monta.ontimeupdate=()=>{if(!naMao&&!somObra&&monta.duration){regua.value=monta.currentTime/monta.duration*1000;fase()}}
+$('casas').onclick=e=>{const b=e.target.closest('button');if(!b)return;naMao=true;if(somObra)paraMontar();monta.pause();casa(b.dataset.i)}
+$('verObra').onclick=()=>{casa();naMao=true;if(somObra){monta.currentTime=0}else{somObra=true;monta.onloadedmetadata=null;monta.src='v/filme-obra.mp4';monta.muted=false;monta.controls=true;$('verObra').textContent='Ver do começo'}toca(monta)}
+new IntersectionObserver(([e])=>{if(e.isIntersecting){if(!monta.src)paraMontar();if(!naMao&&!calmo)toca(monta)}else monta.pause()},{threshold:.35}).observe(monta)
+
 /* Filmes inteiros: um aberto por vez. */
 const FILMES=[['bia','Era pra ser só você?','A equipe que trabalha enquanto a Bia dorme'],['terreno','Você só tem o terreno?','A casa aparece antes de existir'],['pao','De onde veio o pão francês?','Documentário feito só com imagens livres']]
 $('sala').innerHTML=FILMES.map(([i,t,d],k)=>`<figure class="${k?'':'abre'}"><video src="v/filme-${i}.mp4" poster="v/filme-${i}.webp" playsinline preload="none" ${k?'':'controls'} aria-label="${t}"></video><button class="cobre" type="button"><b>${t}</b><span>${d}</span></button></figure>`).join('')

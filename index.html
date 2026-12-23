@@ -39,6 +39,9 @@
  </div>
 </section>
 
+<!-- Vídeo de apresentação: aparece sozinho quando APRESENTACAO, no app.js, tiver o nome do arquivo. -->
+<section class="apresenta" id="apresenta" data-luz="noite" hidden><div class="miolo"><h2>Deixa eu te mostrar o Sócio</h2><video id="falo" controls playsinline preload="none"></video></div></section>
+
 <section class="mesa" id="mesa" data-luz="aurora"><div class="miolo">
  <form class="frase" onsubmit="return false"><label for="negocio">Eu digo ao Sócio:</label><span class="troca"><select id="negocio"></select></span></form>
  <p class="volta" id="mesaFrase"></p>
@@ -55,7 +58,7 @@
  <article style="--c:#FFC52E"><img src="e/texto.webp" alt="" width="900" height="1080" loading="lazy"><div><h3>Texto</h3><p>Oferta, mensagem, post e roteiro. O que só você sabe fica marcado para completar.</p></div></article>
  <article style="--c:#F58FB4"><img src="e/imagem.webp" alt="" width="900" height="1080" loading="lazy"><div><h3>Imagem</h3><p>Post, carrossel e story em seis visuais, com a sua cor, o seu nome e a sua foto.</p></div></article>
  <article style="--c:#FF6A48"><img src="e/pagina.webp" alt="" width="900" height="1080" loading="lazy"><div><h3>Página</h3><p>Seis visuais para a mesma página, em um arquivo pronto. Depois confere se o que foi ao ar é o que você aprovou.</p></div></article>
- <article style="--c:#6F8BFF"><img src="e/video.webp" alt="" width="900" height="1080" loading="lazy"><div><h3>Vídeo</h3><p>Tira as pausas do que você gravou e edita em cinco estilos. Não quer aparecer? Tem 23 visuais e documentário com fatos conferidos.</p></div></article>
+ <article style="--c:#6F8BFF"><img src="e/video.webp" alt="" width="900" height="1080" loading="lazy"><div><h3>Vídeo</h3><p>Tira as pausas do que você gravou e edita em cinco estilos. Não quer aparecer? Tem 23 visuais documentário com fatos conferidos e obra em 3D.</p></div></article>
  <article style="--c:#B49AFF"><img src="e/memoria.webp" alt="" width="900" height="1080" loading="lazy"><div><h3>Memória</h3><p>Guarda preço, tom, marca e o que você já decidiu. Você pode ver, corrigir e apagar.</p></div></article>
 </div></div></section>
 
@@ -66,10 +69,19 @@
  <div class="aparelho" id="aparelho"><div class="pilha-video" id="pilhaVideo"></div><div class="controles"><button type="button" id="tocar">Tocar com som</button></div></div>
 </div></section>
 
+<section class="obra" id="obra" data-luz="planta"><div class="miolo">
+ <div class="canteiro"><h2>Construa a casa antes da obra</h2>
+  <p>Para quem vende terreno, casa, projeto ou reforma. Você escolhe os andares, as cores e a piscina. O Sócio constrói em 3D, narra e assina com o seu nome.</p>
+  <label class="regua" for="regua"><span id="fase">Arraste para construir</span><input type="range" id="regua" min="0" max="1000" value="0" aria-valuetext="Planta no papel"></label>
+  <div class="casas" id="casas" role="group" aria-label="Casas que ele já fez"></div>
+  <p class="nota">Imagem ilustrativa: não é a planta do seu cliente. O programa que desenha em 3D é gratuito e o Claude instala. Cada filme leva perto de 1 hora em um computador simples. Horizonte Terrenos é um nome inventado.</p></div>
+ <div class="torre3d"><div class="quadro3d"><video id="monta" muted playsinline preload="none" poster="v/obra-0.webp" width="540" height="960" aria-label="A casa em 3D sendo construída"></video><img id="casaFoto" alt="" hidden></div><button type="button" class="botao" id="verObra">Assistir com som</button></div>
+</div></section>
+
 <section class="filmes" id="filmes" data-luz="noite"><div class="miolo">
  <div class="cabeca"><h2>Filmes inteiros, com começo, meio e fim</h2></div>
  <div class="sala" id="sala"></div>
- <p class="nota">O documentário o SÓC.IO faz a partir de uma frase. Nos outros dois ele fez a edição; as cenas vieram de ferramentas de IA pagas à parte, e a casa em 3D ainda não vem no programa. Pessoas e negócios são inventados. <a href="https://estilo.maiconlourenco.com/" target="_blank" rel="noopener">Ver os 23 visuais sem gravação</a></p>
+ <p class="nota">O documentário o SÓC.IO faz a partir de uma frase. Nos outros dois ele fez a edição, e as cenas vieram de ferramentas de IA pagas à parte. Pessoas e negócios são inventados. <a href="https://estilo.maiconlourenco.com/" target="_blank" rel="noopener">Ver os 23 visuais sem gravação</a></p>
 </div></section>
 
 <section class="programa" id="programa" data-luz="ceu"><div class="miolo">
@@ -83,7 +95,7 @@
  <div class="etiqueta"><h2>O Sócio inteiro por</h2><p class="valor" aria-label="297 reais, uma única vez"><span aria-hidden="true">R$</span><b id="valor" aria-hidden="true">297</b></p>
   <p><b>Você paga uma única vez.</b> O gasto mensal obrigatório é só o Claude, a partir de US$ 20, pago direto à Anthropic.</p>
   <p>Os seis profissionais, os cinco estilos de edição, os 23 visuais e o documentário. Você tem 7 dias para desistir e receber de volta.</p>
-  <p class="precisa"><b>Antes de comprar:</b> você precisa de um computador com Windows e da assinatura do Claude. Não roda no celular.</p><a class="botao escuro" href="https://pay.kiwify.com.br/71YNR0q">Comprar por R$ 297</a><p class="miudo">O pagamento é feito na Kiwify, com cartão, Pix ou boleto.</p></div>
+  <p class="precisa"><b>Antes de comprar:</b> você precisa de um computador com Windows e da assinatura do Claude. Não roda no celular.</p><a class="botao escuro" href="https://pay.kiwify.com.br/71YNR0q">Comprar por R$ 297</a><p class="miudo">O pagamento é feito na Kiwify, com cartão, Pix ou boleto. <a href="licenca.html">Leia a licença e os termos</a>.</p></div>
  <div class="fora"><h3>O que você paga fora do SÓC.IO</h3>
   <dl><div><dt>Claude Pro</dt><dd><b>US$ 20 por mês.</b> É o plano mais barato que serve. Você assina direto com a Anthropic, e ele tem limite de uso.</dd></div>
   <div><dt>Programas de vídeo</dt><dd><b>R$ 0.</b> O Claude instala. Ocupam cerca de 2 GB.</dd></div>
